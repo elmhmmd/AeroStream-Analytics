@@ -3,3 +3,6 @@ Brief.md
 /chroma__db
 best_model.pkl
 label_encoder.pkl
+./__pycache__
+./Airflow
+Presentation_SC.pdf
